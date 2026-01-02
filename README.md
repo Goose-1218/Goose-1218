@@ -1,20 +1,15 @@
-# Hi, I'm Greeshmanth 👋
+# Hi, I'm Greesh
 
-🎓 First-year Artificial Intelligence student at Vrije Universiteit Amsterdam  
-💻 Interested in data, AI, and building small practical projects  
-📚 Currently learning Python, data analysis, and machine learning basics  
+First-year Artificial Intelligence student at Vrije Universiteit Amsterdam  
+Interested in data, AI, and building projects  
+Currently learning Python, data analysis, and machine learning basics  
 
-## 🔧 Skills
+##  Skills
 - Python (NumPy, Pandas, scikit-learn)  
 - Data analysis & visualization  
-- Git & GitHub  
+- Git & GitHub   
 
-## 📂 Projects
-- Data analysis on public datasets  
-- Simple machine learning models  
-- Small automation scripts  
-
-## 📫 Contact
+##  Contact
 - Email: g.balasa.06@gmail.com
 - LinkedIn: https://www.linkedin.com/in/greeshmanth-balasa-a17774375/
 

@@ -1,6 +1,6 @@
 # Hi, I'm Greesh
 
-First-year Artificial Intelligence student at Vrije Universiteit Amsterdam  
+Artificial Intelligence student at Vrije Universiteit Amsterdam  
 Interested in data, AI, and building projects  
 Currently learning Python, data analysis, and machine learning basics  
 
